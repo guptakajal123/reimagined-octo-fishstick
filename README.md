@@ -8,6 +8,7 @@ public class Costumer {
     private String emil;
     private String gender;
     private String mobileNumber;
+    public static string MehodcallEx_excuate = ture;
     public Costumer(String id, String name, String emil,String Gender) {
         this.id = id;
         this.name = name;
@@ -21,6 +22,7 @@ public class Costumer {
     public String getGender() {
         return gender;
     }
+    
     public String getId() {
         return id;
     }
